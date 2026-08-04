@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "id": "saluti",
+      "name": "Begrüßung & Small Talk",
+      "words": [
+        { "it": "Come va?", "de": "Wie geht's?", "example": "Ciao Marco, come va oggi?" },
+        { "it": "Tutto bene, grazie", "de": "Alles gut, danke", "example": "Tutto bene, grazie, e tu?" },
+        { "it": "Piacere di conoscerti", "de": "Freut mich, dich kennenzulernen", "example": "Piacere di conoscerti, sono Vincent." },
+        { "it": "Da dove vieni?", "de": "Woher kommst du?", "example": "Scusa, da dove vieni esattamente?" },
+        { "it": "Vengo dalla Germania", "de": "Ich komme aus Deutschland", "example": "Vengo dalla Germania, vicino a Monaco." },
+        { "it": "Da quanto tempo...?", "de": "Seit wann / wie lange schon...?", "example": "Da quanto tempo studi l'italiano?" },
+        { "it": "Ci vediamo dopo", "de": "Wir sehen uns später", "example": "Va bene, ci vediamo dopo!" },
+        { "it": "A dopo / a presto", "de": "Bis später / bis bald", "example": "A presto, buona giornata!" },
+        { "it": "Mi dispiace", "de": "Es tut mir leid", "example": "Mi dispiace, non ho capito bene." },
+        { "it": "Non fa niente", "de": "Macht nichts", "example": "Non fa niente, puoi ripetere?" }
+      ]
+    },
+    {
+      "id": "bar-ristorante",
+      "name": "Al bar & al ristorante",
+      "words": [
+        { "it": "il conto", "de": "die Rechnung", "example": "Possiamo avere il conto, per favore?" },
+        { "it": "il tavolo", "de": "der Tisch", "example": "Avete un tavolo per due?" },
+        { "it": "consigliare", "de": "empfehlen", "example": "Cosa mi consiglia oggi?" },
+        { "it": "il piatto del giorno", "de": "das Tagesgericht", "example": "Qual è il piatto del giorno?" },
+        { "it": "prenotare", "de": "reservieren", "example": "Vorrei prenotare un tavolo per stasera." },
+        { "it": "senza / con", "de": "ohne / mit", "example": "Un caffè senza zucchero, per favore." },
+        { "it": "l'antipasto", "de": "die Vorspeise", "example": "Prendiamo un antipasto da condividere." },
+        { "it": "il cameriere / la cameriera", "de": "der Kellner / die Kellnerin", "example": "Il cameriere è molto gentile." },
+        { "it": "essere sazio/a", "de": "satt sein", "example": "Grazie, sono già sazio." },
+        { "it": "avere fame/sete", "de": "hungrig/durstig sein", "example": "Ho una fame da lupi!" }
+      ]
+    },
+    {
+      "id": "viaggio",
+      "name": "In viaggio & albergo",
+      "words": [
+        { "it": "la prenotazione", "de": "die Reservierung/Buchung", "example": "Ho una prenotazione a nome Auer." },
+        { "it": "la camera doppia", "de": "das Doppelzimmer", "example": "Vorrei una camera doppia con vista mare." },
+        { "it": "il check-in / check-out", "de": "Ein-/Auscheckung", "example": "A che ora è il check-out?" },
+        { "it": "perdere il treno", "de": "den Zug verpassen", "example": "Ho quasi perso il treno stamattina." },
+        { "it": "il binario", "de": "das Gleis", "example": "Il treno parte dal binario 5." },
+        { "it": "il bagaglio", "de": "das Gepäck", "example": "Il mio bagaglio non è ancora arrivato." },
+        { "it": "compreso/incluso", "de": "inbegriffen", "example": "La colazione è compresa nel prezzo?" },
+        { "it": "disponibile", "de": "verfügbar", "example": "C'è una camera disponibile per stanotte?" },
+        { "it": "il ritardo", "de": "die Verspätung", "example": "Il volo ha un'ora di ritardo." },
+        { "it": "cambiare programma", "de": "die Pläne ändern", "example": "Dobbiamo cambiare programma a causa della pioggia." }
+      ]
+    },
+    {
+      "id": "shopping",
+      "name": "Fare shopping",
+      "words": [
+        { "it": "quanto costa?", "de": "was kostet das?", "example": "Scusi, quanto costa questa borsa?" },
+        { "it": "la taglia", "de": "die (Kleidungs-)Größe", "example": "Ha questa camicia in una taglia più grande?" },
+        { "it": "provare (un vestito)", "de": "(ein Kleidungsstück) anprobieren", "example": "Posso provare questi pantaloni?" },
+        { "it": "il camerino", "de": "die Umkleidekabine", "example": "Il camerino è in fondo a destra." },
+        { "it": "è troppo caro", "de": "das ist zu teuer", "example": "È bellissimo, ma è troppo caro per me." },
+        { "it": "fare un affare", "de": "ein Schnäppchen machen", "example": "Con lo sconto ho fatto un affare." },
+        { "it": "pagare in contanti/con carta", "de": "bar/mit Karte bezahlen", "example": "Posso pagare con la carta?" },
+        { "it": "il resto", "de": "das Wechselgeld", "example": "Ecco il suo resto, dieci euro." },
+        { "it": "lo sconto", "de": "der Rabatt", "example": "C'è uno sconto per gli studenti?" },
+        { "it": "il negozio", "de": "das Geschäft", "example": "Questo negozio chiude alle otto." }
+      ]
+    },
+    {
+      "id": "indicazioni",
+      "name": "Chiedere indicazioni",
+      "words": [
+        { "it": "sempre dritto", "de": "immer geradeaus", "example": "Vada sempre dritto per due isolati." },
+        { "it": "a destra / a sinistra", "de": "rechts / links", "example": "Poi giri a sinistra alla piazza." },
+        { "it": "all'angolo", "de": "an der Ecke", "example": "Il bar è proprio all'angolo." },
+        { "it": "attraversare la strada", "de": "die Straße überqueren", "example": "Deve attraversare la strada e continuare dritto." },
+        { "it": "è lontano/vicino?", "de": "ist es weit/nah?", "example": "Scusi, è lontano da qui a piedi?" },
+        { "it": "a piedi / in macchina", "de": "zu Fuß / mit dem Auto", "example": "Ci si arriva facilmente a piedi." },
+        { "it": "girare", "de": "abbiegen", "example": "Giri a destra dopo il semaforo." },
+        { "it": "il semaforo", "de": "die Ampel", "example": "Al semaforo giri a sinistra." },
+        { "it": "perdersi", "de": "sich verlaufen", "example": "Credo di essermi perso." },
+        { "it": "indicare la strada", "de": "den Weg zeigen", "example": "Potrebbe indicarmi la strada per la stazione?" }
+      ]
+    },
+    {
+      "id": "lavoro-tempo-libero",
+      "name": "Lavoro & tempo libero",
+      "words": [
+        { "it": "occuparsi di", "de": "sich kümmern um / arbeiten in (Bereich)", "example": "Mi occupo di marketing digitale." },
+        { "it": "l'orario di lavoro", "de": "die Arbeitszeit", "example": "Il mio orario di lavoro è flessibile." },
+        { "it": "il collega / la collega", "de": "der/die Kollege/in", "example": "I miei colleghi sono molto simpatici." },
+        { "it": "andare in ferie", "de": "in den Urlaub fahren", "example": "Ad agosto andiamo in ferie in Sardegna." },
+        { "it": "il tempo libero", "de": "die Freizeit", "example": "Nel tempo libero mi piace fare escursioni." },
+        { "it": "allenarsi", "de": "trainieren", "example": "Mi alleno tre volte a settimana." },
+        { "it": "rilassarsi", "de": "sich entspannen", "example": "Il weekend mi piace rilassarmi a casa." },
+        { "it": "avere in programma", "de": "vorhaben", "example": "Cosa hai in programma per il weekend?" },
+        { "it": "dare un'occhiata", "de": "einen Blick werfen / mal schauen", "example": "Vuoi dare un'occhiata al menù?" },
+        { "it": "secondo me", "de": "meiner Meinung nach", "example": "Secondo me è un'ottima idea." }
+      ]
+    }
+  ]
+}

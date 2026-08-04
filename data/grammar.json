@@ -1,0 +1,63 @@
+{
+  "categories": [
+    {
+      "id": "presente",
+      "name": "Presente indicativo",
+      "exercises": [
+        { "type": "fill", "prompt": "Io ___ (parlare) italiano ogni giorno.", "answer": "parlo", "explanation": "-are Verben: io parlo, tu parli, lui/lei parla..." },
+        { "type": "fill", "prompt": "Noi ___ (finire) il lavoro alle sei.", "answer": "finiamo", "explanation": "-ire Verben wie finire: finisco, finisci, finisce, finiamo, finite, finiscono." },
+        { "type": "mc", "prompt": "Wie heißt 'ich gehe' auf Italienisch?", "options": ["io vado", "io vai", "io va", "io andare"], "answer": "io vado", "explanation": "andare ist unregelmäßig: vado, vai, va, andiamo, andate, vanno." },
+        { "type": "fill", "prompt": "Tu ___ (avere) tempo domani?", "answer": "hai", "explanation": "avere: ho, hai, ha, abbiamo, avete, hanno." },
+        { "type": "mc", "prompt": "Loro ___ (essere) italiani.", "options": ["sono", "siamo", "è", "sei"], "answer": "sono", "explanation": "essere: sono, sei, è, siamo, siete, sono." },
+        { "type": "fill", "prompt": "Lei ___ (volere) un caffè?", "answer": "vuole", "explanation": "volere: voglio, vuoi, vuole, vogliamo, volete, vogliono." },
+        { "type": "mc", "prompt": "Welche Form ist richtig: 'Noi ___ a Roma'?", "options": ["viviamo", "vivono", "vivo", "vive"], "answer": "viviamo", "explanation": "vivere: vivo, vivi, vive, viviamo, vivete, vivono." }
+      ]
+    },
+    {
+      "id": "passato-prossimo",
+      "name": "Passato prossimo",
+      "exercises": [
+        { "type": "mc", "prompt": "Ieri (io) ___ al cinema.", "options": ["sono andato", "ho andato", "andavo", "vado"], "answer": "sono andato", "explanation": "andare bildet das Perfekt mit essere: sono andato/a." },
+        { "type": "fill", "prompt": "Lei ___ (mangiare) la pizza ieri sera.", "answer": "ha mangiato", "explanation": "mangiare bildet das Perfekt mit avere: ho/hai/ha mangiato." },
+        { "type": "mc", "prompt": "Welches Hilfsverb braucht 'partire' im Perfekt?", "options": ["essere", "avere", "beide gleich häufig", "keins von beiden"], "answer": "essere", "explanation": "Bewegungsverben wie partire, andare, venire, arrivare nutzen essere." },
+        { "type": "fill", "prompt": "Noi ___ (vedere) un bel film.", "answer": "abbiamo visto", "explanation": "vedere hat ein unregelmäßiges Partizip: visto (statt veduto)." },
+        { "type": "mc", "prompt": "'Maria è andata al mercato.' - warum endet 'andata' auf -a?", "options": ["weil das Subjekt weiblich ist", "weil es ein Zufall ist", "weil andare immer -a nimmt", "es ist ein Fehler"], "answer": "weil das Subjekt weiblich ist", "explanation": "Bei essere-Verben stimmt das Partizip in Geschlecht/Zahl mit dem Subjekt überein." },
+        { "type": "fill", "prompt": "Tu ___ (fare) i compiti?", "answer": "hai fatto", "explanation": "fare hat das unregelmäßige Partizip 'fatto'." }
+      ]
+    },
+    {
+      "id": "modali",
+      "name": "Verbi modali (dovere, potere, volere)",
+      "exercises": [
+        { "type": "mc", "prompt": "'Ich muss arbeiten' auf Italienisch:", "options": ["Devo lavorare", "Posso lavorare", "Voglio lavorare", "So lavorare"], "answer": "Devo lavorare", "explanation": "dovere = müssen: devo, devi, deve, dobbiamo, dovete, devono." },
+        { "type": "mc", "prompt": "'Kannst du mir helfen?' auf Italienisch:", "options": ["Puoi aiutarmi?", "Devi aiutarmi?", "Vuoi aiutarti?", "Sai aiutarmi?"], "answer": "Puoi aiutarmi?", "explanation": "potere = können: posso, puoi, può, possiamo, potete, possono." },
+        { "type": "fill", "prompt": "Io ___ (volere) imparare a parlare meglio l'italiano.", "answer": "voglio", "explanation": "volere: voglio, vuoi, vuole, vogliamo, volete, vogliono." },
+        { "type": "mc", "prompt": "Unterschied zwischen 'potere' und 'sapere' bei 'können':", "options": ["potere = dürfen/in der Lage sein, sapere = eine Fähigkeit beherrschen", "beide bedeuten exakt dasselbe", "sapere wird nie benutzt", "potere ist nur für Vergangenheit"], "answer": "potere = dürfen/in der Lage sein, sapere = eine Fähigkeit beherrschen", "explanation": "'So nuotare' (ich kann schwimmen = Fähigkeit) vs. 'Posso nuotare' (ich darf/kann jetzt schwimmen)." },
+        { "type": "fill", "prompt": "Noi non ___ (potere) uscire stasera, piove troppo.", "answer": "possiamo", "explanation": "potere: posso, puoi, può, possiamo, potete, possono." }
+      ]
+    },
+    {
+      "id": "domande-opinioni",
+      "name": "Fragen stellen & Meinung äußern",
+      "exercises": [
+        { "type": "mc", "prompt": "Wie fragt man 'Warum?' auf Italienisch?", "options": ["Perché?", "Perché è?", "Come mai è?", "Che cosa perché?"], "answer": "Perché?", "explanation": "'Perché' bedeutet sowohl 'warum' als auch 'weil', je nach Kontext." },
+        { "type": "fill", "prompt": "___ ti chiami? (Frage nach dem Namen)", "answer": "come", "explanation": "'Come ti chiami?' = Wie heißt du?" },
+        { "type": "mc", "prompt": "'Ich finde, dass...' beginnt man auf Italienisch am natürlichsten mit:", "options": ["Secondo me...", "Io trovo che...", "Per me è...", "Penso è..."], "answer": "Secondo me...", "explanation": "'Secondo me' ist die gängigste Art, die eigene Meinung einzuleiten." },
+        { "type": "fill", "prompt": "Penso ___ (dass) sia una buona idea. (Konjunktion einsetzen)", "answer": "che", "explanation": "'Penso che' + Konjunktiv ist eine feste Struktur, um Meinungen auszudrücken." },
+        { "type": "mc", "prompt": "Wie fragt man höflich nach einer Wiederholung?", "options": ["Può ripetere, per favore?", "Ripeti!", "Cosa dici tu?", "Ripetere ora"], "answer": "Può ripetere, per favore?", "explanation": "Höflichkeitsform mit 'Lei': Può ripetere, per favore?" },
+        { "type": "fill", "prompt": "Non sono d'accordo, ___ (aber) capisco il tuo punto di vista.", "answer": "però", "explanation": "'però' = aber/jedoch, sehr häufig um eine Gegenmeinung einzuleiten." }
+      ]
+    },
+    {
+      "id": "connettori",
+      "name": "Sätze verbinden & flüssiger sprechen",
+      "exercises": [
+        { "type": "mc", "prompt": "Welches Wort drückt eine Folge/Konsequenz aus?", "options": ["quindi", "però", "mentre", "cioè"], "answer": "quindi", "explanation": "'quindi' = also/deshalb, drückt eine logische Folge aus." },
+        { "type": "fill", "prompt": "Prima vado in palestra, ___ (danach) faccio la doccia.", "answer": "poi", "explanation": "'poi' = danach/dann, verbindet zeitliche Abläufe." },
+        { "type": "mc", "prompt": "'cioè' bedeutet am ehesten:", "options": ["das heißt / genauer gesagt", "trotzdem", "vielleicht", "niemals"], "answer": "das heißt / genauer gesagt", "explanation": "'cioè' wird benutzt, um etwas genauer zu erklären oder zu präzisieren." },
+        { "type": "fill", "prompt": "Mi piace viaggiare, ___ (obwohl) non ho molto tempo libero.", "answer": "anche se", "explanation": "'anche se' = obwohl/auch wenn." },
+        { "type": "mc", "prompt": "Um zwei gegensätzliche Ideen zu verbinden, nutzt man am besten:", "options": ["ma / però", "e / anche", "quindi / allora", "cioè / infatti"], "answer": "ma / però", "explanation": "'ma' und 'però' leiten einen Gegensatz ein (aber/jedoch)." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Italiano Attivo</title>
+<meta name="theme-color" content="#0b6e4f">
+<meta name="description" content="Italienisch aktiv sprechen lernen">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Italiano">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>🇮🇹 Italiano Attivo</h1>
+</header>
+
+<main id="app">
+
+  <!-- KONVERSATION -->
+  <section id="tab-konversation" class="tab active">
+    <div class="scenario-bar">
+      <label for="scenario-select">Szenario:</label>
+      <select id="scenario-select">
+        <option value="libero">Freies Gespräch</option>
+        <option value="bar">Al bar / caffè</option>
+        <option value="ristorante">Al ristorante</option>
+        <option value="viaggio">In viaggio / albergo</option>
+        <option value="shopping">Fare shopping</option>
+        <option value="indicazioni">Chiedere indicazioni</option>
+        <option value="lavoro">Parlare del lavoro</option>
+        <option value="tempo-libero">Tempo libero e hobby</option>
+      </select>
+      <button id="reset-chat" title="Neues Gespräch starten">↺</button>
+    </div>
+    <div id="chat-window" class="chat-window"></div>
+    <form id="chat-form" class="chat-form">
+      <textarea id="chat-input" rows="1" placeholder="Scrivi in italiano..." autocomplete="off"></textarea>
+      <button type="button" id="mic-btn" title="Spracheingabe">🎤</button>
+      <button type="submit" id="send-btn">➤</button>
+    </form>
+    <p id="chat-hint" class="hint"></p>
+  </section>
+
+  <!-- VOKABELN -->
+  <section id="tab-vokabeln" class="tab">
+    <div class="vocab-controls">
+      <select id="vocab-category"></select>
+      <span id="vocab-progress" class="progress-label"></span>
+    </div>
+    <div id="flashcard" class="flashcard">
+      <div class="flashcard-inner">
+        <div class="flashcard-front"></div>
+        <div class="flashcard-back"></div>
+      </div>
+    </div>
+    <div class="vocab-actions">
+      <button id="vocab-again" class="btn-again">Nochmal üben</button>
+      <button id="vocab-known" class="btn-known">Kann ich ✓</button>
+    </div>
+  </section>
+
+  <!-- GRAMMATIK -->
+  <section id="tab-grammatik" class="tab">
+    <div class="vocab-controls">
+      <select id="grammar-category"></select>
+      <span id="grammar-progress" class="progress-label"></span>
+    </div>
+    <div id="grammar-exercise" class="grammar-exercise"></div>
+  </section>
+
+</main>
+
+<nav class="tabbar">
+  <button class="tab-btn active" data-tab="konversation">💬<span>Sprechen</span></button>
+  <button class="tab-btn" data-tab="vokabeln">🗂️<span>Vokabeln</span></button>
+  <button class="tab-btn" data-tab="grammatik">✏️<span>Grammatik</span></button>
+</nav>
+
+<div id="install-banner" class="install-banner hidden">
+  <span>Auf den Homescreen packen, um die App wie eine echte App zu öffnen.</span>
+  <button id="install-dismiss">×</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
